@@ -1,0 +1,23 @@
+public class Produto  {
+    private String nome;
+    private double price;
+
+    public Produto(String nome, double price) {
+        this.nome = nome;
+        this.price = price;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public double getPrice(){
+        return price;
+    }
+
+    public void exibir(){
+        System.out.println("Produto: " + nome);
+        System.out.println("Valor: R$ " + price);
+    }
+
+}
