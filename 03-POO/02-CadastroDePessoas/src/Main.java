@@ -11,7 +11,6 @@ public class Main {
 
         int opcao = 0;
 
-        // O menu continuará aparecendo enquanto a opção for diferente de 5
         do {
 
             opcao = Integer.parseInt(JOptionPane.showInputDialog(
