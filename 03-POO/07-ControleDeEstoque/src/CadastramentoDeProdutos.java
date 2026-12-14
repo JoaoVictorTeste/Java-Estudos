@@ -3,6 +3,7 @@ public class CadastramentoDeProdutos {
     private String descricaoDoProduto;
     private double price;
     private int quantidadeDeEstoque;
+    private static final int ESTOQUE_MINIMO = 5;
 
     public CadastramentoDeProdutos(String nome, String descricaoDoProduto, double price, int quantidadeDeEstoque){
         this.nome = nome;
@@ -35,7 +36,12 @@ public class CadastramentoDeProdutos {
         this.price = price;
     }
 
+    public boolean estoqueBaixo() {
+        return quantidadeDeEstoque <= ESTOQUE_MINIMO;
+    }
+
     public String exibir(){
+        String aviso = estoqueBaixo() ? "  ⚠ ESTOQUE BAIXO" : "";
         return "Nome: " + nome + "\n" +
                 "Descrição: " + descricaoDoProduto + "\n" +
                 "Preço: " + price + "\n" +

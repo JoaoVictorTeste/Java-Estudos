@@ -98,6 +98,10 @@ public class Main {
                         } else if (quantidadeBaixa > produtosEncontrado.getQuantidadeDeEstoque()) {
                             JOptionPane.showMessageDialog(null, "Estoque insuficiente! Disponível: "
                                     + produtosEncontrado.getQuantidadeDeEstoque());
+                        }else if (produtosEncontrado.estoqueBaixo()) {
+                            JOptionPane.showMessageDialog(null,
+                                    "ATENÇÃO: estoque baixo! Restam "
+                                            + produtosEncontrado.getQuantidadeDeEstoque() + " unidades.");
                         } else {
                             int novoEstoque = produtosEncontrado.getQuantidadeDeEstoque() - quantidadeBaixa;
                             produtosEncontrado.setQuantidadeDeEstoque(novoEstoque);
