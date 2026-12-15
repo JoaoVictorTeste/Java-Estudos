@@ -1,7 +1,7 @@
 public class Carro {
-    String marca;
-    int ano;
-    int vel;
+    private String marca;
+    private int ano;
+    private int vel;
 
     public Carro(String marca, int ano, int vel){
         this.marca = marca;
